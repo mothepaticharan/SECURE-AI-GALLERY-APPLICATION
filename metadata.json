@@ -1,0 +1,5 @@
+{
+  "name": "Secure AI Gallery Application",
+  "description": "An intelligent privacy scanner that automatically identifies and protects sensitive documents like IDs, bank statements, and medical records in your photo gallery.",
+  "requestFramePermissions": []
+}
